@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+                                /*--------------HEADER---------------*/
+
+                                /*cor: #D196E1 roxo claro
+                                       #600C79 roxo escuro
+                                       #C86EE1 rosa
+                                       #7E3294 sei qual que e*/
+header {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #C86EE1;
+}
+.container-header{
+    display: flex;
+    align-items: center;
+    justify-content:flex-start;
+    padding: 15px 0px 0px 0px;
+}
+header img{
+    width: 150px;
+    border-radius: 50%;
+    margin: 0px 80px 0px 0px;
+    padding: 30px;
+}
+h1{
+    font-size: 60px;
+    font-family: "noto sans mono cjk jp regular";
+    color: #7E3294;
+    margin: 0px 0px 0px 250px;
+}
+spam{
+    font-family: "geon";
+    color:#600C79;
+}
+
+                                /*--------------NAV---------------*/
+nav ul{
+    display:flex;
+    list-style: none;
+    margin: 0px 0px 0px 150%;
+    padding: 25px 0px 0px 0px;
+}
+nav ul li {
+    margin: 10px;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: "noto sans mono cjk jp regular";
+    color: rgba(0, 0, 0, 0.755);
+    font-size: 16px;
+  }
+                            /*-----------MAIN---------------*/
+                         /*-----------SECTION 1---------------*/
+main{
+    margin: 0px auto 0px auto;
+    width: 60%;
+    height: 60vw;
+    background-color:#d196e100 ;
+}
+.container-1{
+    display: flex;
+}
+.container-1 img{
+    width: 250px;
+    margin: 80px 40px 0px 20px;
+}
+.container-1 .h2-2{
+    width: 400px;
+    margin: 60px 0px 0px 40px;
+    font-size: 30px;
+    color: #600C79;
+    font-family:"noto sans mono cjk jp regular";
+}
+.container-1 p{
+    font-family: "Hind Siliguri", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    font-style: normal;
+    margin: 40px 10px 0px 10px;
+    width: 450px;
+    height: 200px;
+}
+.container-1 .h2-1{
+    position: absolute;
+    font-size: 25px;
+    margin: 50px 0px 0px 10px;
+    width: 350px;
+    color: #600C79;
+    
+}
+.container-1 .img-2{
+    margin: 350px 0px 0px 100px;
+    position: absolute;
+    width: 400px;
+}
+
+                         /*-----------SECTION 2---------------*/
+.container-2 {
+    width: 100%;
+    height: 30vw;
+    margin: 180px 0px 0px 0px;
+    background-color: #852ca0ca;
+    padding: 10px 10px 10px 10px;
+}
+
+#topico-1{
+    width: 200px;
+    height: 100px;
+    border: black solid 1px;
+    border-radius: 40px;
+    padding: 10px 10px 10px 100px;
+}
+fieldset{
+    display: flex;
+    justify-content: center;
+    width: 300px;
+}
+
+   /*margin: 0px 100px 10px 0px;
+         /*  /\   /\   /\   /\
+            top right boton left */
